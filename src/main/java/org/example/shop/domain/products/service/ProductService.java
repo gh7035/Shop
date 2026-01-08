@@ -1,15 +1,13 @@
 package org.example.shop.domain.products.service;
 
 import lombok.RequiredArgsConstructor;
-import org.example.shop.domain.products.dto.Request.AddProductDTO;
+import org.example.shop.domain.products.presentation.dto.Request.AddProductDTO;
 import org.example.shop.domain.products.entity.Product;
 import org.example.shop.domain.products.exception.DuplicateProductException;
-import org.example.shop.domain.products.repository.ProductRepository;
+import org.example.shop.domain.products.entity.repository.ProductRepository;
 import org.example.shop.domain.products.exception.ProductNotFoundExceptioin;
-import org.example.shop.domain.user.entity.User;
 import org.example.shop.global.auth.CustomUserDetails;
-import org.example.shop.global.exception.UserNotFoundException;
-import org.example.shop.domain.user.repository.UserRepository;
+import org.example.shop.domain.user.entity.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

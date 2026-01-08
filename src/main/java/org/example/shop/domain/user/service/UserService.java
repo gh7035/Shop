@@ -1,14 +1,13 @@
 package org.example.shop.domain.user.service;
 
 import lombok.RequiredArgsConstructor;
-import org.example.shop.domain.user.dto.Request.JoinUserDTO;
-import org.example.shop.domain.user.dto.Response.JoinSuccessDTO;
+import org.example.shop.domain.user.presentation.dto.Request.JoinUserDTO;
+import org.example.shop.domain.user.presentation.dto.Response.JoinSuccessDTO;
 import org.example.shop.domain.user.entity.User;
 import org.example.shop.domain.user.exception.DuplicateUserException;
 import org.example.shop.global.auth.Role;
 import org.example.shop.global.exception.UserNotFoundException;
-import org.example.shop.domain.user.repository.UserRepository;
-import org.hibernate.mapping.Join;
+import org.example.shop.domain.user.entity.repository.UserRepository;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 
@@ -38,6 +37,7 @@ public class UserService {
                 .userId(newUser.getUserId())
                 .build();
     }
+
 
     public User findByUserId(Long userId) { //read
         return userRepository.findById(userId)

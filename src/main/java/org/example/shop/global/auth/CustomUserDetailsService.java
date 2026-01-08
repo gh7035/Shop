@@ -2,7 +2,7 @@ package org.example.shop.global.auth;
 
 import lombok.RequiredArgsConstructor;
 import org.example.shop.domain.user.entity.User;
-import org.example.shop.domain.user.repository.UserRepository;
+import org.example.shop.domain.user.entity.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;

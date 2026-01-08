@@ -2,19 +2,15 @@ package org.example.shop.domain.order.service;
 
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
-import org.example.shop.domain.order.dto.Request.BuyRequestDTO;
+import org.example.shop.domain.order.presentation.dto.Request.BuyRequestDTO;
 import org.example.shop.domain.order.entity.Order;
-import org.example.shop.domain.order.repository.OrderRepository;
+import org.example.shop.domain.order.entity.repository.OrderRepository;
 import org.example.shop.domain.products.entity.Product;
 import org.example.shop.domain.products.exception.ProductNotFoundExceptioin;
-import org.example.shop.domain.products.repository.ProductRepository;
+import org.example.shop.domain.products.entity.repository.ProductRepository;
 import org.example.shop.domain.user.entity.User;
-import org.example.shop.domain.user.repository.UserRepository;
 import org.example.shop.global.auth.CustomUserDetails;
 import org.example.shop.global.exception.UserNotFoundException;
-import org.springframework.security.core.Authentication;
-import org.springframework.security.core.userdetails.UserDetails;
-import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.stereotype.Service;
 
 @Service
